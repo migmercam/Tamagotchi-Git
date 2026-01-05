@@ -1,0 +1,5 @@
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hola Git"); // Requisito del ejercicio 1.2 [cite: 49]
+    }
+}
