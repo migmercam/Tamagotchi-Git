@@ -1,37 +1,75 @@
 package org.example;
+
 import java.util.Scanner;
 
 public class Main {
     private static Scanner lector = new Scanner(System.in);
+    //declaramos las variables de las estadisticas del bicho aqui para usarlas en todo *
+    public static int saciedad = 4;
+    public static int energia = 6;
+    public static int diversion = 6;
+
     public static void main(String[] args) {
         int opcion;
 
-        do{
-            opcion=menuPrincipal();
-            if (opcion==0) System.out.println("!Adios¡");
-        }while(opcion != 0);
+
+        do {
+            opcion = menuPrincipal();
+            if (opcion == 0) System.out.println("!Adios¡");
+        } while (opcion != 0);
 
     }
-//Creamos el metodo para que se muestre el menu principal
-    private static int menuPrincipal(){
+
+    //Creamos el metodo para que se muestre el menu principal
+    private static int menuPrincipal() {
         int opcion = -1;
-        while(opcion < 0 || opcion >4){
-            System.out.println("~~MENÚ TAMAGOTCHI~~");
+        while (opcion < 0 || opcion > 4) {
+            System.out.println("~~MENU TAMAGOTCHI~~");
             System.out.println("1. Estado");
             System.out.println("2. Comer");
             System.out.println("3. Jugar");
             System.out.println("4. Dormir");
             System.out.println("0. Salir");
             System.out.println("Selecciona una de las opciones del menú");
-if(lector.hasNextInt()){
-    opcion= lector.nextInt();
-}else {
-    lector.next();
+            if (lector.hasNextInt()) {
+                opcion = lector.nextInt();
+            } else {
+                lector.next();
+            }
+
+        }
+        return opcion;
+    }
+
+    //Creamos el metodo para ver el estado
+    private static void mostrarEstado() {
+        if (saciedad <= 0 || energia <= 0 || diversion <= 0) {
+            System.out.println(" (x_x) Game over!");
+            System.out.println(" /|_|\\");
+            System.out.println("  | | ");
+        }else if (saciedad >= 5 & energia >= 5 & diversion >= 5 ){
+            System.out.println(" (•‿•) ¡Estoy feliz!");
+            System.out.println(" /|_|\\");
+            System.out.println("  | | ");
+        }else if (saciedad <= 4 ){
+            System.out.println("Hambriento \n" +
+                    " (•︵•) ¡ Tengo hambre! \uD83C\uDF57\n" +
+                    " /|x|\\\n" +
+                    "  | |\n");
+
+        }else if (energia <=4){
+            System.out.println("Cansado");
+            System.out.println(" (-_-) Zzz");
+            System.out.println(" /|_|\\");
+            System.out.println("  | | ");
+
+        }else if (diversion <=4){
+            System.out.println(" (-︵-) Estoy aburrido");
+            System.out.println(" /|_|\\ ¡Juega conmigo!");
+            System.out.println("  | | ");
+
+        }
+    }
 }
-
-        }return opcion;
-    }
-
-    }
 
 
