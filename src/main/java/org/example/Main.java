@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class Main {
     private static Scanner lector = new Scanner(System.in);
     //declaramos las variables de las estadisticas del bicho aqui para usarlas en todo *
-    public static int saciedad = 4;
+    public static int saciedad = 6;
     public static int energia = 6;
     public static int diversion = 6;
 
@@ -16,6 +16,16 @@ public class Main {
         do {
             opcion = menuPrincipal();
             if (opcion == 0) System.out.println("!Adios¡");
+            if(opcion==1)mostrarEstado();
+            else if (opcion==2) {
+                if(saciedad<10){
+                    saciedad+=5;
+                    diversion-=1;
+                    System.out.println("El tamagotchi ha comido");
+                } else {
+                    System.out.println("No tengo hambre!");
+                }
+            }
         } while (opcion != 0);
 
     }
