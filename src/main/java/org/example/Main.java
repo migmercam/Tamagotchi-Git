@@ -19,11 +19,11 @@ public class Main {
             if(opcion==1)mostrarEstado();
             else if (opcion==2) {
                 if(saciedad<10){
-                    saciedad+=5;
+                    saciedad+=3;
                     diversion-=1;
-                    System.out.println("El tamagotchi ha comido");
+                    System.out.println("El tamagotchi ha comido"+"\n saciedad"+saciedad);
                 } else {
-                    System.out.println("No tengo hambre!");
+                    System.out.println("No tengo hambre!"+"\n saciedad"+saciedad);
                 }
             }
         } while (opcion != 0);
