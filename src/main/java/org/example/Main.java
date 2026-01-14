@@ -82,7 +82,18 @@ public class Main {
         System.out.println("No tengo hambre!"+"\n saciedad "+saciedad);
     }
     }
-
+    public static void jugar(){
+    if(diversion <= 10){
+        diversion +=3;
+        if(diversion >10)diversion =10;
+        saciedad -=1;
+        energia -=1;
+        System.out.println("A jugar!  Diversion: "+diversion);
+        mostrarEstado();
+    }else{
+        System.out.println("No quiero jugar más Diversion: "+diversion);
+    }
+    }
 }
 
 
