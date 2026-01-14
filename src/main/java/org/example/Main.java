@@ -12,20 +12,13 @@ public class Main {
     public static void main(String[] args) {
         int opcion;
 
-
         do {
             opcion = menuPrincipal();
             if (opcion == 0) System.out.println("!Adios¡");
             if(opcion==1)mostrarEstado();
-            else if (opcion==2) {
-                if(saciedad<10){
-                    saciedad+=3;
-                    diversion-=1;
-                    System.out.println("El tamagotchi ha comido"+"\n saciedad"+saciedad);
-                } else {
-                    System.out.println("No tengo hambre!"+"\n saciedad"+saciedad);
-                }
-            }
+            else if (opcion==2)comer();
+
+
         } while (opcion != 0);
 
     }
@@ -80,6 +73,16 @@ public class Main {
 
         }
     }
+    public static void comer(){
+        if(saciedad<10){
+        saciedad+=3;
+        diversion-=1;
+        System.out.println("El tamagotchi ha comido"+"\n saciedad"+saciedad);
+    } else {
+        System.out.println("No tengo hambre!"+"\n saciedad "+saciedad);
+    }
+    }
+
 }
 
 
