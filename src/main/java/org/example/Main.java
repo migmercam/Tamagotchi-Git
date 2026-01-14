@@ -86,8 +86,8 @@ public class Main {
     if(diversion <= 10){
         diversion +=3;
         if(diversion >10)diversion =10;
-        saciedad -=1;
-        energia -=1;
+        saciedad -=2;
+        energia -=3;
         System.out.println("A jugar!  Diversion: "+diversion);
         mostrarEstado();
     }else{
