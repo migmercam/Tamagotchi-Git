@@ -94,6 +94,19 @@ public class Main {
         System.out.println("No quiero jugar más Diversion: "+diversion);
     }
     }
-}
+    public static void dormir(){
+        if (energia < 10) {
+            energia += 3;
+            if (energia > 10) energia = 10;
+            saciedad -= 3;
+            diversion -= 2;
+            System.out.println("Zzz... Energía: " + energia);
+            mostrarEstado();
+        } else {
+            System.out.println("¡No tengo sueño!  Energia: "+energia);
+        }
+    }
+    }
+
 
 
